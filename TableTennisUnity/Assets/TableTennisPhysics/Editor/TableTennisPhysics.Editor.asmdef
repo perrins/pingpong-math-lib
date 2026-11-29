@@ -1,0 +1,7 @@
+{
+    "name": "TableTennisPhysics.Editor",
+    "rootNamespace": "TableTennisPhysics.Editor",
+    "references": [],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": false
+}

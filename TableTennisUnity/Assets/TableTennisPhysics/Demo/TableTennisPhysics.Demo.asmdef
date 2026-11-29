@@ -1,0 +1,6 @@
+{
+    "name": "TableTennisPhysics.Demo",
+    "rootNamespace": "TableTennisPhysics.Demo",
+    "references": ["TableTennisPhysics"],
+    "autoReferenced": true
+}

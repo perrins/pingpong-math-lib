@@ -1,0 +1,25 @@
+# Unity: generated folders
+/TableTennisUnity/Library/
+/TableTennisUnity/Temp/
+/TableTennisUnity/Obj/
+/TableTennisUnity/obj/
+/TableTennisUnity/Logs/
+/TableTennisUnity/Builds/
+/TableTennisUnity/UserSettings/
+/TableTennisUnity/MemoryCaptures/
+
+# Unity: project files it regenerates (they contain machine-specific paths)
+/TableTennisUnity/*.csproj
+/TableTennisUnity/*.sln
+/TableTennisUnity/*.slnx
+/TableTennisUnity/test-results.xml
+
+# .NET build output
+bin/
+obj/
+
+# IDE
+.idea/
+.vs/
+*.user
+*.DotSettings.user
